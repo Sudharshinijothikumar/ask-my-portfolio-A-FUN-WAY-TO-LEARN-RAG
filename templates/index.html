@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karthikraja Sivakumar — Portfolio</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --blue: #1e3a8a;
+      --yellow: #eab308;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1.25rem 6rem;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    header {
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    .tag {
+      display: inline-block;
+      background: #fef9c3;
+      color: #854d0e;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      margin-bottom: 0.5rem;
+    }
+    h1 { font-size: 2rem; color: var(--blue); }
+    p.bio { color: var(--muted); margin: 0.5rem 0 1rem; }
+    .links a {
+      display: inline-block;
+      margin-right: 0.75rem;
+      color: var(--blue);
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    h2 {
+      font-size: 1.15rem;
+      color: var(--blue);
+      border-left: 4px solid var(--yellow);
+      padding-left: 0.6rem;
+      margin: 1.75rem 0 0.85rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.2rem;
+      margin-bottom: 0.85rem;
+    }
+    .card h3 { font-size: 1rem; }
+    .card span { font-size: 0.85rem; color: var(--muted); display: block; margin-bottom: 0.4rem; }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+
+    /* Floating RAG Chat Widget */
+    .chat-btn {
+      position: fixed; bottom: 20px; right: 20px;
+      background: var(--blue); color: #fff;
+      border: none; border-radius: 999px;
+      padding: 0.75rem 1.2rem; font-weight: 600;
+      cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    .chat-box {
+      display: none; position: fixed; bottom: 75px; right: 20px;
+      width: 330px; background: var(--card);
+      border: 1px solid var(--border); border-radius: 10px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+      overflow: hidden; flex-direction: column;
+    }
+    .chat-header {
+      background: var(--blue); color: #fff;
+      padding: 0.75rem 1rem; font-weight: 600; font-size: 0.92rem;
+      display: flex; justify-content: space-between;
+    }
+    .chat-messages {
+      height: 250px; overflow-y: auto; padding: 0.85rem;
+      display: flex; flex-direction: column; gap: 0.6rem;
+      font-size: 0.88rem;
+    }
+    .msg { padding: 0.55rem 0.75rem; border-radius: 8px; max-width: 85%; }
+    .bot { background: #eff6ff; color: var(--text); align-self: flex-start; }
+    .user { background: var(--blue); color: #fff; align-self: flex-end; }
+    .chat-input {
+      display: flex; border-top: 1px solid var(--border);
+    }
+    .chat-input input {
+      flex: 1; border: none; padding: 0.7rem; outline: none; font-size: 0.88rem;
+    }
+    .chat-input button {
+      background: var(--yellow); color: var(--text);
+      border: none; padding: 0 1rem; font-weight: 700; cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="tag">M.Sc. Software Systems • AI &amp; Full-Stack</span>
+      <h1>Karthikraja Sivakumar</h1>
+      <p class="bio">Building scalable web apps, Generative AI pipelines, and data solutions with Python &amp; Java.</p>
+      <div class="links">
+        <a href="mailto:karthikraja200205@gmail.com">Email</a>
+        <a href="https://github.com/karthikraja100" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/karthik-raja-s" target="_blank">LinkedIn</a>
+      </div>
+    </header>
+
+    <h2>Experience</h2>
+    <div class="card">
+      <h3>Intern — Digital Innovation Dojo</h3>
+      <span>ELGI Equipments Ltd • June 2025 – Oct 2025</span>
+      <p>Built a 12-language Llama 3.1 translation pipeline, deduplicated 400k CRM records using TF-IDF, and automated SharePoint-to-Dataverse ETL.</p>
+    </div>
+
+    <h2>Projects</h2>
+    <div class="card">
+      <h3>Eat-Sleep-Train-Repeat (AI Fitness Platform)</h3>
+      <span>Django • JavaScript • Google Gemini API</span>
+      <p>Full-stack fitness tracker with a Muscle Heatmap Visualizer to prevent overtraining (Published at AICTE-VAANI 2025).</p>
+    </div>
+    <div class="card">
+      <h3>Library Management System &amp; Smart IoT Irrigation</h3>
+      <span>Java/JDBC/MySQL • Arduino/ESP8266</span>
+      <p>Web-based library portal on Apache Tomcat and automated soil-moisture crop irrigation via Blynk Cloud.</p>
+    </div>
+
+    <h2>Skills &amp; Education</h2>
+    <div class="card">
+      <p><strong>Stack:</strong> Python, Advanced Java, SQL, HTML/CSS/JS, Llama 3.1, LangChain, Scikit-learn, Power BI, MongoDB.</p>
+      <p style="margin-top:0.4rem;"><strong>Education:</strong> M.Sc. Software Systems, KG College of Arts and Science (GPA: 8.5).</p>
+    </div>
+  </div>
+
+  <!-- Floating Chat UI -->
+  <button class="chat-btn" onclick="toggleChat()">Ask My AI Bot</button>
+  <div class="chat-box" id="chatBox">
+    <div class="chat-header">
+      <span>Portfolio RAG Assistant</span>
+      <span style="cursor:pointer" onclick="toggleChat()">✕</span>
+    </div>
+    <div class="chat-messages" id="messages">
+      <div class="msg bot">Hi! Ask me anything about Karthikraja's projects, internship, or skills.</div>
+    </div>
+    <form class="chat-input" onsubmit="sendMessage(event)">
+      <input type="text" id="userInput" placeholder="e.g., What did he build at ELGI?" required />
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <script>
+    function toggleChat() {
+      const box = document.getElementById("chatBox");
+      box.style.display = box.style.display === "flex" ? "none" : "flex";
+    }
+
+    async function sendMessage(e) {
+      e.preventDefault();
+      const input = document.getElementById("userInput");
+      const text = input.value.trim();
+      if (!text) return;
+
+      addMsg(text, "user");
+      input.value = "";
+      const loading = addMsg("Thinking...", "bot");
+
+      const res = await fetch("/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ question: text })
+      });
+      const data = await res.json();
+      loading.textContent = data.answer;
+    }
+
+    function addMsg(text, cls) {
+      const div = document.createElement("div");
+      div.className = "msg " + cls;
+      div.textContent = text;
+      const box = document.getElementById("messages");
+      box.appendChild(div);
+      box.scrollTop = box.scrollHeight;
+      return div;
+    }
+  </script>
+</body>
+</html>

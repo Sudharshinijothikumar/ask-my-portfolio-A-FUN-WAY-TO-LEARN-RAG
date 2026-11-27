@@ -1,0 +1,4 @@
+flask
+groq
+scikit-learn
+python-dotenv
